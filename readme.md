@@ -1,4 +1,4 @@
-# shopverse FinTech Fraud Detection Dashboard
+# SHOPVERSE FinTech Fraud Detection Dashboard
 
 ## 📊 Overview
 This Power BI dashboard analyzes financial transactions and provides insights into fraud detection.
